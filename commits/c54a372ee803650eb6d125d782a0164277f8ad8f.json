@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "repository": "github/caas",
+ "commit": "c54a372ee803650eb6d125d782a0164277f8ad8f",
+ "ref": "refs/heads/ilia/main",
+ "event": "push",
+ "actor": "automation",
+ "workflow": "ci",
+ "job": "checks",
+ "run": {
+  "number": "1",
+  "attempt": "1",
+  "url": "https://forgejo-ha.ilia.ae/github/caas/actions/runs/1"
+ },
+ "runner": "",
+ "tools": {
+  "image": "localhost/ci-ansible:59ec7160825d",
+  "python": "3.13.18",
+  "ansible-core": "2.18.20",
+  "ansible-lint": "26.11.1",
+  "shellcheck": "0.10.0"
+ },
+ "started": "2026-12-09T09:37:50Z",
+ "finished": "2026-12-09T09:37:52Z",
+ "signature": {
+  "required": false,
+  "status": "unchecked",
+  "detail": "signed, but CI_ALLOWED_SIGNERS is empty",
+  "commits_checked": 1,
+  "signers": [],
+  "not_good": [
+   {
+    "commit": "c54a372ee803650eb6d125d782a0164277f8ad8f",
+    "status": "unchecked",
+    "author": "fedora.ilia.ae <fedora@ilia.ae>",
+    "subject": "Home CI: checks of this repository on the home Forgejo (ci-check: js)"
+   }
+  ],
+  "range_note": null,
+  "ok": true
+ },
+ "checks": [
+  {
+   "name": "js",
+   "command": "ci-check js",
+   "cwd": ".",
+   "exit_code": 0,
+   "result": "pass",
+   "seconds": 0.4,
+   "tail": [
+    "── js: 12 files",
+    "ok    caas-web/src/main/resources/public/js/add.js",
+    "ok    caas-web/src/main/resources/public/js/d3.min.js",
+    "ok    caas-web/src/main/resources/public/js/graph.js",
+    "ok    caas-web/src/main/resources/public/js/jquery.min.js",
+    "ok    caas-web/src/main/resources/public/js/live.js",
+    "ok    caas-web/src/main/resources/public/js/menu.js",
+    "ok    caas-web/src/main/resources/public/js/search_bar.js",
+    "ok    caas-web/src/main/resources/public/js/server.js",
+    "ok    caas-web/src/main/resources/public/js/subscribe.js",
+    "ok    caas-web/src/main/resources/public/js/table.js",
+    "ok    caas-web/src/main/resources/public/js/vue.js",
+    "ok    caas-web/src/main/resources/public/js/vue.min.js",
+    "js: 12 files, 0 new failures"
+   ]
+  }
+ ],
+ "result": "pass",
+ "reasons": []
+}
